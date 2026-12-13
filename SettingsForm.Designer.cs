@@ -62,10 +62,10 @@
             // 
             // groupBox1
             // 
-            this.groupBox1.Controls.Add(this.Method_Unicode);
             this.groupBox1.Controls.Add(this.Method_ScanCode);
             this.groupBox1.Controls.Add(this.Method_AutoIt);
             this.groupBox1.Controls.Add(this.Method_Forms);
+            this.groupBox1.Controls.Add(this.Method_Unicode);
             this.groupBox1.Location = new System.Drawing.Point(12, 12);
             this.groupBox1.Name = "groupBox1";
             this.groupBox1.Size = new System.Drawing.Size(204, 112);
@@ -76,18 +76,18 @@
             // Method_Unicode
             //
             this.Method_Unicode.AutoSize = true;
-            this.Method_Unicode.Location = new System.Drawing.Point(6, 19);
+            this.Method_Unicode.Location = new System.Drawing.Point(6, 88);
             this.Method_Unicode.Name = "Method_Unicode";
             this.Method_Unicode.Size = new System.Drawing.Size(143, 17);
             this.Method_Unicode.TabIndex = 1;
             this.Method_Unicode.Tag = "4";
-            this.Method_Unicode.Text = "Unicode (mixed / RDP)";
+            this.Method_Unicode.Text = "SendInput (Unicode)";
             this.Method_Unicode.UseVisualStyleBackColor = true;
             // 
             // Method_ScanCode
             // 
             this.Method_ScanCode.AutoSize = true;
-            this.Method_ScanCode.Location = new System.Drawing.Point(6, 88);
+            this.Method_ScanCode.Location = new System.Drawing.Point(6, 65);
             this.Method_ScanCode.Name = "Method_ScanCode";
             this.Method_ScanCode.Size = new System.Drawing.Size(74, 17);
             this.Method_ScanCode.TabIndex = 4;
@@ -98,7 +98,7 @@
             // Method_AutoIt
             // 
             this.Method_AutoIt.AutoSize = true;
-            this.Method_AutoIt.Location = new System.Drawing.Point(6, 65);
+            this.Method_AutoIt.Location = new System.Drawing.Point(6, 42);
             this.Method_AutoIt.Name = "Method_AutoIt";
             this.Method_AutoIt.Size = new System.Drawing.Size(81, 17);
             this.Method_AutoIt.TabIndex = 2;
@@ -110,7 +110,7 @@
             // Method_Forms
             // 
             this.Method_Forms.AutoSize = true;
-            this.Method_Forms.Location = new System.Drawing.Point(6, 42);
+            this.Method_Forms.Location = new System.Drawing.Point(6, 19);
             this.Method_Forms.Name = "Method_Forms";
             this.Method_Forms.Size = new System.Drawing.Size(104, 17);
             this.Method_Forms.TabIndex = 1;
@@ -126,7 +126,7 @@
             this.versionLabel.ForeColor = System.Drawing.SystemColors.GrayText;
             this.versionLabel.Location = new System.Drawing.Point(12, 321);
             this.versionLabel.Name = "versionLabel";
-            this.versionLabel.Size = new System.Drawing.Size(190, 15);
+            this.versionLabel.Size = new System.Drawing.Size(100, 15);
             this.versionLabel.TabIndex = 5;
             this.versionLabel.Text = "v0.0.0";
             this.versionLabel.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
